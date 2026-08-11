@@ -1,0 +1,42 @@
+{
+ "snapshots": [
+  {
+   "id": "070826",
+   "label": "07 Aug 2026",
+   "files": {
+    "responses": true,
+    "mentions": true,
+    "diagnostics": true,
+    "stance": false,
+    "best_pick": false,
+    "verdicts": false,
+    "c4_failures": true,
+    "facts": false,
+    "dashboard_evidence": false,
+    "fact_links": false,
+    "citations_official": false,
+    "source_candidates": false,
+    "authority_conflicts": false
+   }
+  },
+  {
+   "id": "290726",
+   "label": "29 Jul 2026",
+   "files": {
+    "responses": true,
+    "mentions": true,
+    "diagnostics": true,
+    "stance": true,
+    "best_pick": true,
+    "verdicts": true,
+    "c4_failures": false,
+    "facts": true,
+    "dashboard_evidence": true,
+    "fact_links": true,
+    "citations_official": true,
+    "source_candidates": true,
+    "authority_conflicts": true
+   }
+  }
+ ]
+}

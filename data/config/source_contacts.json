@@ -1,0 +1,110 @@
+{
+ "schema_version": "1.0",
+ "publishers": [
+  {
+   "canonical_source": "moneysmart",
+   "display_name": "MoneySmart",
+   "research_status": "verified",
+   "researched_at": "2026-08-11",
+   "research_notes": "MoneySmart's editorial guidelines invite readers to report errors through its support address under Corrections & Accountability.",
+   "research_evidence_urls": [
+    "https://www.moneysmart.sg/editorial-guidelines"
+   ],
+   "channels": [
+    {
+     "id": "editorial_corrections",
+     "type": "email",
+     "primary": true,
+     "destination": "support@moneysmart.com",
+     "purpose": "Editorial corrections and accountability",
+     "instructions": "Email the concern with the affected article URL and the official source supporting the requested review.",
+     "evidence_url": "https://www.moneysmart.sg/editorial-guidelines"
+    }
+   ]
+  },
+  {
+   "canonical_source": "whistleout",
+   "display_name": "WhistleOut",
+   "research_status": "verified",
+   "researched_at": "2026-08-11",
+   "research_notes": "WhistleOut provides a Contact Us page with a website-feedback submission route.",
+   "research_evidence_urls": [
+    "https://www.whistleout.com.sg/Contact-Us"
+   ],
+   "channels": [
+    {
+     "id": "website_feedback",
+     "type": "web_form",
+     "primary": true,
+     "destination": "https://www.whistleout.com.sg/Contact-Us",
+     "purpose": "Website feedback and correction requests",
+     "instructions": "Copy the prepared draft, open the official contact page, and submit it through the website-feedback route.",
+     "evidence_url": "https://www.whistleout.com.sg/Contact-Us"
+    }
+   ]
+  },
+  {
+   "canonical_source": "singsaver",
+   "display_name": "SingSaver",
+   "research_status": "verified",
+   "researched_at": "2026-08-11",
+   "research_notes": "SingSaver's official terms provide a written complaint address for concerns about its services.",
+   "research_evidence_urls": [
+    "https://www.singsaver.com.sg/page/singsaver-terms"
+   ],
+   "channels": [
+    {
+     "id": "written_complaints",
+     "type": "email",
+     "primary": true,
+     "destination": "info@singsaver.com.sg",
+     "purpose": "Written complaints and content concerns",
+     "instructions": "Email the concern with the affected SingSaver URL and the official source supporting the requested review.",
+     "evidence_url": "https://www.singsaver.com.sg/page/singsaver-terms"
+    }
+   ]
+  },
+  {
+   "canonical_source": "dollars_and_sense",
+   "display_name": "DollarsAndSense",
+   "research_status": "verified",
+   "researched_at": "2026-08-11",
+   "research_notes": "DollarsAndSense's editorial policy invites feedback and comments on editorial content at its editorial address.",
+   "research_evidence_urls": [
+    "https://dollarsandsense.sg/editorial-policy/"
+   ],
+   "channels": [
+    {
+     "id": "editorial_feedback",
+     "type": "email",
+     "primary": true,
+     "destination": "editorial@dollarsandsense.sg",
+     "purpose": "Editorial feedback and corrections",
+     "instructions": "Email the editorial team with the affected article URL and the official source supporting the requested review.",
+     "evidence_url": "https://dollarsandsense.sg/editorial-policy/"
+    }
+   ]
+  },
+  {
+   "canonical_source": "circles_life",
+   "display_name": "Circles.Life",
+   "research_status": "verified",
+   "researched_at": "2026-08-11",
+   "research_notes": "Circles.Life's official Help Centre directs visitors to its Contact Us area and web chat service.",
+   "research_evidence_urls": [
+    "https://www.circles.life/sg/help-center/#contact-us"
+   ],
+   "channels": [
+    {
+     "id": "help_centre_contact",
+     "type": "web_form",
+     "primary": true,
+     "destination": "https://www.circles.life/sg/help-center/#contact-us",
+     "purpose": "Help Centre contact and content concerns",
+     "instructions": "Copy the prepared draft, open the Contact Us area, and paste the request into the available web chat route.",
+     "evidence_url": "https://www.circles.life/sg/help-center/#contact-us"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+[
+ {
+  "id": "chatgpt",
+  "name": "ChatGPT",
+  "input_dir": "chatgpt",
+  "file_prefix": "_summary_chatgpt",
+  "defects": [
+   "glued_brand_names"
+  ]
+ },
+ {
+  "id": "google_ai_overview",
+  "name": "Google AI Overview",
+  "input_dir": "google_ai_overview",
+  "file_prefix": "_summary_google_ai_overview",
+  "defects": [
+   "dropped_entities"
+  ]
+ }
+]

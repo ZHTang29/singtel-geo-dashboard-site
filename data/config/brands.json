@@ -1,0 +1,379 @@
+[
+ {
+  "id": "singtel",
+  "name": "Singtel",
+  "type": "owned",
+  "domains": [
+   "singtel.com",
+   "shop.singtel.com",
+   "cast.singtel.com",
+   "cdn1.singteldigital.com",
+   "cdn2.singteldigital.com"
+  ],
+  "sectors": [
+   "mobile_prepaid",
+   "mobile_postpaid",
+   "broadband",
+   "tv"
+  ],
+  "aliases": [
+   "Singtel"
+  ]
+ },
+ {
+  "id": "gomo",
+  "name": "GOMO by Singtel",
+  "type": "owned",
+  "parent": "singtel",
+  "domains": [
+   "gomo.sg"
+  ],
+  "sectors": [
+   "mobile_postpaid",
+   "broadband"
+  ],
+  "aliases": [
+   "GOMO by Singtel",
+   "GOMO"
+  ]
+ },
+ {
+  "id": "heya",
+  "name": "heya",
+  "type": "owned",
+  "parent": "singtel",
+  "domains": [
+   "heya.sg"
+  ],
+  "sectors": [
+   "mobile_postpaid"
+  ],
+  "aliases": [
+   "heya"
+  ],
+  "status": "migrated"
+ },
+ {
+  "id": "starhub",
+  "name": "StarHub",
+  "type": "competitor",
+  "domains": [
+   "starhub.com",
+   "corporate.starhub.com"
+  ],
+  "sectors": [
+   "mobile_prepaid",
+   "mobile_postpaid",
+   "broadband",
+   "tv"
+  ],
+  "aliases": [
+   "StarHub"
+  ]
+ },
+ {
+  "id": "giga",
+  "name": "giga!",
+  "type": "competitor",
+  "parent": "starhub",
+  "domains": [
+   "giga.com.sg"
+  ],
+  "sectors": [
+   "mobile_prepaid",
+   "mobile_postpaid"
+  ],
+  "aliases": [
+   "giga!",
+   "giga"
+  ]
+ },
+ {
+  "id": "eight",
+  "name": "eight",
+  "type": "competitor",
+  "domains": [
+   "eight.com.sg"
+  ],
+  "sectors": [
+   "mobile_prepaid",
+   "mobile_postpaid",
+   "broadband"
+  ],
+  "aliases": [
+   "eight"
+  ]
+ },
+ {
+  "id": "m1",
+  "name": "M1",
+  "type": "competitor",
+  "domains": [
+   "m1.com.sg"
+  ],
+  "sectors": [
+   "mobile_prepaid",
+   "mobile_postpaid",
+   "broadband"
+  ],
+  "aliases": [
+   "M1"
+  ]
+ },
+ {
+  "id": "maxx",
+  "name": "Maxx",
+  "type": "competitor",
+  "parent": "m1",
+  "domains": [
+   "maxxonline.sg",
+   "maxx.sg"
+  ],
+  "sectors": [
+   "mobile_postpaid"
+  ],
+  "aliases": [
+   "Maxx"
+  ]
+ },
+ {
+  "id": "simba",
+  "name": "SIMBA",
+  "type": "competitor",
+  "domains": [
+   "simba.sg",
+   "support.simba.sg"
+  ],
+  "sectors": [
+   "mobile_prepaid",
+   "mobile_postpaid",
+   "broadband"
+  ],
+  "aliases": [
+   "SIMBA",
+   "SIMBA Telecom"
+  ]
+ },
+ {
+  "id": "myrepublic",
+  "name": "MyRepublic",
+  "type": "competitor",
+  "parent": "starhub",
+  "domains": [
+   "myrepublic.net"
+  ],
+  "sectors": [
+   "mobile_postpaid",
+   "broadband"
+  ],
+  "aliases": [
+   "MyRepublic"
+  ],
+  "mvno": true,
+  "network": {
+   "mobile_postpaid": "m1",
+   "broadband": "starhub"
+  }
+ },
+ {
+  "id": "circles_life",
+  "name": "Circles.Life",
+  "type": "competitor",
+  "domains": [
+   "circles.life",
+   "circlesasiasupport.zendesk.com"
+  ],
+  "sectors": [
+   "mobile_prepaid",
+   "mobile_postpaid"
+  ],
+  "aliases": [
+   "Circles.Life",
+   "Circles Life"
+  ],
+  "mvno": true,
+  "network": "m1"
+ },
+ {
+  "id": "viewqwest",
+  "name": "ViewQwest",
+  "type": "competitor",
+  "domains": [
+   "viewqwest.com"
+  ],
+  "sectors": [
+   "broadband"
+  ],
+  "aliases": [
+   "ViewQwest"
+  ]
+ },
+ {
+  "id": "whizcomms",
+  "name": "WhizComms",
+  "type": "competitor",
+  "domains": [
+   "whizcomms.com.sg"
+  ],
+  "sectors": [
+   "broadband"
+  ],
+  "aliases": [
+   "WhizComms"
+  ]
+ },
+ {
+  "id": "zero1",
+  "name": "Zero1",
+  "type": "competitor",
+  "domains": [
+   "zero1.sg",
+   "support.zero1.sg",
+   "2go.zero1.sg"
+  ],
+  "sectors": [
+   "mobile_postpaid"
+  ],
+  "aliases": [
+   "Zero1"
+  ],
+  "mvno": true,
+  "network": "singtel"
+ },
+ {
+  "id": "zym_mobile",
+  "name": "ZYM Mobile",
+  "type": "competitor",
+  "domains": [
+   "zym.sg"
+  ],
+  "sectors": [
+   "mobile_postpaid"
+  ],
+  "aliases": [
+   "ZYM Mobile",
+   "ZYM"
+  ],
+  "mvno": true,
+  "network": "singtel"
+ },
+ {
+  "id": "cmlink_singapore",
+  "name": "CMLink Singapore",
+  "type": "competitor",
+  "domains": [
+   "cmlink.com"
+  ],
+  "sectors": [
+   "mobile_postpaid"
+  ],
+  "aliases": [
+   "CMLink Singapore",
+   "CMLink"
+  ],
+  "mvno": true,
+  "network": "singtel"
+ },
+ {
+  "id": "vivifi",
+  "name": "VIVIFI",
+  "type": "competitor",
+  "domains": [
+   "vivifi.me"
+  ],
+  "sectors": [
+   "mobile_postpaid"
+  ],
+  "aliases": [
+   "VIVIFI"
+  ],
+  "mvno": true,
+  "network": "singtel"
+ },
+ {
+  "id": "cuniq_singapore",
+  "name": "CUniq Singapore",
+  "type": "competitor",
+  "domains": [
+   "cuniq.sg",
+   "cuniq.com"
+  ],
+  "sectors": [
+   "mobile_postpaid"
+  ],
+  "aliases": [
+   "CUniq Singapore",
+   "CUniq"
+  ],
+  "mvno": true,
+  "network": "starhub"
+ },
+ {
+  "id": "redone_mobile_singapore",
+  "name": "redONE Mobile Singapore",
+  "type": "competitor",
+  "domains": [
+   "redonemobile.com.sg",
+   "redone.com.sg"
+  ],
+  "sectors": [
+   "mobile_postpaid"
+  ],
+  "aliases": [
+   "redONE Mobile Singapore",
+   "redONE"
+  ],
+  "status": "ceased",
+  "ceased_on": "2026-06-30"
+ },
+ {
+  "id": "changi_mobile",
+  "name": "Changi Mobile",
+  "type": "competitor",
+  "domains": [
+   "changimobile.com"
+  ],
+  "sectors": [
+   "mobile_postpaid"
+  ],
+  "aliases": [
+   "Changi Mobile"
+  ],
+  "status": "ceased",
+  "ceased_on": "2026-02-28"
+ },
+ {
+  "id": "geenet_mobile",
+  "name": "Geenet Mobile",
+  "type": "competitor",
+  "domains": [
+   "geenet.com.sg"
+  ],
+  "sectors": [
+   "mobile_postpaid"
+  ],
+  "aliases": [
+   "Geenet Mobile",
+   "Geenet"
+  ],
+  "status": "ceased",
+  "ceased_on": "2025-12-31"
+ },
+ {
+  "id": "gorilla_mobile_singapore",
+  "name": "Gorilla Mobile Singapore",
+  "type": "competitor",
+  "domains": [
+   "gorillamobile.sg"
+  ],
+  "sectors": [
+   "mobile_postpaid"
+  ],
+  "aliases": [
+   "Gorilla Mobile Singapore",
+   "Gorilla Mobile"
+  ],
+  "status": "ceased",
+  "ceased_on": null
+ }
+]
